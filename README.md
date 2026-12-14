@@ -1,5 +1,6 @@
 # ExactHold — Local-Currency Protected Payments & Automatic FX Cushion Refunds on Solana
 
+> **Live Demo**: https://exacthold.vercel.app (no wallet or test tokens needed)  
 > **Track**: Long Tail: Consumer Apps with CoinGecko Data (CoinGecko × Superteam Hackathon)  
 > **One-Line Pitch**: *"Agree in Reais, Pesos, Rand, or Rupiah. Lock safely on Solana. When delivered, the seller gets their exact local-currency cash-out amount—and every unused cent of FX cushion automatically returns to the buyer."*
 

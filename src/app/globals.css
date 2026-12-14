@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --font-jakarta: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+    "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --font-jetbrains: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, Monaco, Consolas,
+    monospace;
+  --ease-out-strong: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+html,
+body {
+  background-color: #f6f8fa;
+  color: #0f172a;
+  font-family: var(--font-jakarta);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tactile consumer button press physics */
+.tactile-btn {
+  transition: transform 150ms var(--ease-out-strong),
+    background-color 150ms ease,
+    border-color 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.tactile-btn:active:not(:disabled) {
+  transform: scale(0.982);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tactile-btn,
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Wise / Stripe daylight styling for Solana Wallet Adapter button & modal */
+.exacthold-wallet-wrap .wallet-adapter-button {
+  height: 38px !important;
+  padding: 0 15px !important;
+  border-radius: 9999px !important;
+  background-color: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #0f172a !important;
+  font-family: var(--font-jakarta) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  line-height: 36px !important;
+  white-space: nowrap !important;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04) !important;
+  transition: transform 150ms var(--ease-out-strong), border-color 150ms ease,
+    background-color 150ms ease !important;
+}
+
+@media (max-width: 639px) {
+  .exacthold-wallet-wrap .wallet-adapter-button {
+    height: 34px !important;
+    padding: 0 11px !important;
+    font-size: 12px !important;
+    line-height: 32px !important;
+  }
+}
+
+.exacthold-wallet-wrap .wallet-adapter-button:hover {
+  background-color: #f8fafc !important;
+  border-color: #059669 !important;
+}
+
+.exacthold-wallet-wrap .wallet-adapter-button:active {
+  transform: scale(0.98);
+}
+
+.wallet-adapter-modal-wrapper {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 20px !important;
+  box-shadow: 0 24px 48px -12px rgba(15, 23, 42, 0.18) !important;
+  font-family: var(--font-jakarta) !important;
+}
+
+.wallet-adapter-modal-title {
+  color: #0f172a !important;
+  font-weight: 700 !important;
+}
+
+.wallet-adapter-modal-list .wallet-adapter-button {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+  border-radius: 12px !important;
+  margin-bottom: 6px !important;
+}
+
+.wallet-adapter-modal-list .wallet-adapter-button:hover {
+  background-color: #ecfdf5 !important;
+}
+
+.wallet-adapter-modal-button-close {
+  background-color: #f1f5f9 !important;
+  color: #475569 !important;
+}
